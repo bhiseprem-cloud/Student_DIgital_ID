@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.py[cod]
+students.db
+*.sqlite
+*.sqlite3
+artifacts/
+.solc/
+static/qr_codes/
+.venv/
+output/
+tmp/

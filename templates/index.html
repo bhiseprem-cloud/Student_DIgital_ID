@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CampusID | Digital student credentials</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <header class="site-header"><a class="brand" href="{{ url_for('index') }}"><span class="brand-mark">C</span><span>Campus<span class="brand-light">ID</span></span></a>
+    <nav><a href="{{ url_for('verify_form') }}">Verify a credential</a><a class="nav-admin" href="{{ url_for('admin_login') }}">Admin portal <span>↗</span></a></nav>
+  </header>
+  <main>
+    <section class="hero wrap">
+      <div class="hero-copy"><div class="eyebrow"><span class="pulse-dot"></span> STUDENT CREDENTIALS, REIMAGINED</div>
+        <h1>Proof of learning.<br><span>Made trustworthy.</span></h1>
+        <p class="hero-lede">A simple, secure way to issue and verify student identities. Your details stay private while a tamper-evident fingerprint is recorded on the blockchain.</p>
+        <div class="hero-actions"><a class="button button-primary" href="{{ url_for('register') }}">Get your digital ID <span>→</span></a><a class="button button-quiet" href="{{ url_for('verify_form') }}">Verify an ID</a></div>
+        <div class="trust-note"><span class="trust-icon">✓</span> Verified on a local Ethereum network</div>
+      </div>
+      <div class="hero-visual" aria-label="Example verified digital student ID card">
+        <div class="orb orb-one"></div><div class="orb orb-two"></div>
+        <article class="id-card"><div class="card-top"><div class="card-brand"><span class="mini-mark">C</span> CAMPUSID</div><span class="card-chip">DIGITAL CREDENTIAL</span></div>
+          <div class="card-person"><div class="avatar">AS</div><div><div class="card-name">Aarav Sharma</div><div class="card-id">STUDENT · CSE-2024-018</div></div></div>
+          <div class="card-details"><div><span>INSTITUTION</span><strong>DBATU</strong></div><div><span>PROGRAM</span><strong>Computer Science</strong></div></div>
+          <div class="card-bottom"><span class="verified-pill"><i></i> VERIFIED</span><span class="card-since">ON-CHAIN RECORD</span><div class="card-seal">✳</div></div>
+        </article><div class="float-tag"><span class="tag-check">✓</span><div><b>Identity verified</b><small>Integrity confirmed on-chain</small></div></div>
+        <div class="visual-caption"><span>01</span> YOUR CREDENTIAL, PROTECTED BY CRYPTOGRAPHY</div>
+      </div>
+    </section>
+    <section class="steps-section"><div class="wrap"><div class="section-head"><div><div class="eyebrow">SIMPLE BY DESIGN</div><h2>From registration to verification</h2></div><p>Three clear steps. A credential anyone can check.</p></div>
+      <div class="step-grid"><article class="step-card"><span class="step-no">01</span><div class="step-icon">↗</div><h3>Register</h3><p>Submit your student details. Your college admin will review your request.</p></article><article class="step-card"><span class="step-no">02</span><div class="step-icon step-icon-blue">⌁</div><h3>Get verified</h3><p>Once approved, a cryptographic fingerprint is permanently recorded on-chain.</p></article><article class="step-card"><span class="step-no">03</span><div class="step-icon step-icon-green">⌕</div><h3>Share with confidence</h3><p>Share your Digital ID or QR code so anyone can confirm it's genuine.</p></article></div>
+      <div class="privacy-strip"><span class="privacy-icon">◈</span><div><strong>Personal details stay off the blockchain.</strong><span> Only a one-way cryptographic hash is stored on-chain. Your private information remains in the college database.</span></div><a href="{{ url_for('verify_form') }}">Learn how verification works <span>→</span></a></div>
+    </div></section>
+    <section class="bottom-cta wrap"><div><div class="eyebrow">READY WHEN YOU ARE</div><h2>Your learning deserves proof.</h2></div><a class="button button-primary" href="{{ url_for('register') }}">Create your Digital ID <span>→</span></a></section>
+  </main>
+  <footer class="site-footer wrap"><a class="brand footer-brand" href="{{ url_for('index') }}"><span class="brand-mark">C</span><span>Campus<span class="brand-light">ID</span></span></a><span>Built for trust. Designed for students.</span><span>© 2026 CampusID</span></footer>
+  <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body></html>
